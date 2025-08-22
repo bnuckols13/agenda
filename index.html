@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meeting Agenda: PWSA Amendment Investigation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #fff;
+        }
+        
+        .header {
+            border-bottom: 3px solid #e74c3c;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: normal;
+        }
+        
+        .meeting-info {
+            color: #7f8c8d;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+        
+        .story-headline {
+            color: #e74c3c;
+            font-size: 18px;
+            font-style: italic;
+            margin-top: 15px;
+        }
+        
+        .agenda-section {
+            margin-bottom: 35px;
+            page-break-inside: avoid;
+        }
+        
+        .section-header {
+            background: #ecf0f1;
+            padding: 10px 15px;
+            margin-bottom: 15px;
+            border-left: 4px solid #e74c3c;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        h2 {
+            font-size: 18px;
+            color: #2c3e50;
+            font-weight: bold;
+        }
+        
+        .time {
+            color: #7f8c8d;
+            font-size: 14px;
+            font-style: italic;
+        }
+        
+        .talking-points {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .talking-points li {
+            margin-bottom: 8px;
+            list-style-type: none;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        .talking-points li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #e74c3c;
+        }
+        
+        .key-stat {
+            background: #fef5e7;
+            padding: 15px;
+            margin: 15px 0;
+            border-left: 4px solid #f39c12;
+            font-size: 16px;
+        }
+        
+        .key-stat strong {
+            color: #d68910;
+            font-size: 20px;
+        }
+        
+        .scope-options {
+            background: #fff;
+            border: 1px solid #bdc3c7;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+        
+        .scope-options h3 {
+            color: #e74c3c;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+        
+        .scope-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+        
+        .scope-details div {
+            color: #7f8c8d;
+        }
+        
+        .questions-box {
+            background: #e8f8f5;
+            padding: 15px;
+            margin-top: 20px;
+            border-left: 4px solid #16a085;
+        }
+        
+        .questions-box h3 {
+            color: #16a085;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        
+        .questions-box ol {
+            margin-left: 20px;
+            color: #2c3e50;
+        }
+        
+        .questions-box li {
+            margin-bottom: 8px;
+        }
+        
+        .materials-checklist {
+            background: #f8f9fa;
+            padding: 15px;
+            margin-top: 20px;
+            border: 1px dashed #95a5a6;
+        }
+        
+        .materials-checklist h3 {
+            color: #34495e;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        
+        .checkbox-item {
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .checkbox-item input {
+            margin-right: 10px;
+        }
+        
+        .bottom-line {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 5px;
+        }
+        
+        .bottom-line h3 {
+            color: #ecf0f1;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        
+        .bottom-line p {
+            line-height: 1.8;
+            font-size: 15px;
+        }
+        
+        @media print {
+            body {
+                font-size: 12px;
+            }
+            .agenda-section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Meeting Agenda: PWSA Amendment Investigation</h1>
+        <div class="meeting-info">Meeting with: Rich Lord, PublicSource Editor</div>
+        <div class="meeting-info">Reporter: Brian Nuckols</div>
+        <div class="meeting-info">Date: ____________</div>
+        <div class="story-headline">Story: How PWSA Approved $16.2M in Contract Changes Without Competition</div>
+    </div>
+
+    <div class="key-stat">
+        <strong>$16.2 MILLION</strong> in documented amendments | <strong>100%</strong> unanimous approval | <strong>$313</strong> cost per household | <strong>ZERO</strong> competitive rebids
+    </div>
+
+    <div class="agenda-section">
+        <div class="section-header">
+            <h2>1. Opening: The Story's Core Finding</h2>
+            <span class="time">2 minutes</span>
+        </div>
+        <ul class="talking-points">
+            <li>I've documented $16.2 million in contract amendments in 2024 alone</li>
+            <li>Every single amendment passed unanimously with minimal discussion</li>
+            <li>Pattern centers on repeat vendors who get "urgent" work without rebidding</li>
+            <li>Federal funding deadlines create pressure that overrides best practices</li>
+            <li>This adds approximately $313 to each household's annual water bill</li>
+        </ul>
+    </div>
+
+    <div class="agenda-section">
+        <div class="section-header">
+            <h2>2. Addressing the Tone Question</h2>
+            <span class="time">3 minutes</span>
+        </div>
+        <ul class="talking-points">
+            <li><strong>We're following the money, not chasing villains</strong></li>
+            <li>This is about structural problems that waste taxpayer dollars</li>
+            <li>Federal infrastructure money creates genuine urgency that overrides normal safeguards</li>
+            <li>We have concrete solutions from other cities - this problem is fixable</li>
+            <li>Focus on working families paying inflated bills for a broken process</li>
+        </ul>
+        <div class="key-stat">
+            <strong>Key Differentiator:</strong> PublicSource has covered PWSA extensively, but the amendment process pattern hasn't been explored.
+        </div>
+    </div>
+
+    <div class="agenda-section">
+        <div class="section-header">
+            <h2>3. Scope Options: Right-Sizing the Story</h2>
+            <span class="time">5 minutes</span>
+        </div>
+        
+        <div class="scope-options">
+            <h3>Option A: Tight Focus (800-1200 words)</h3>
+            <p>Highland Pump Station as case study of the amendment problem</p>
+            <div class="scope-details">
+                <div><strong>Timeline:</strong> 1-2 weeks</div>
+                <div><strong>Advantage:</strong> Clean narrative</div>
+            </div>
+        </div>
+        
+        <div class="scope-options" style="border: 2px solid #e74c3c;">
+            <h3>Option B: The Pattern Story (1500-2000 words) ← MY CURRENT DRAFT FOCUS</h3>
+            <p>Full $16.2M documentation, top vendors, federal pressure, solutions</p>
+            <div class="scope-details">
+                <div><strong>Timeline:</strong> 3-4 weeks</div>
+                <div><strong>Advantage:</strong> Comprehensive but manageable</div>
+            </div>
+            <p style="margin-top: 10px; font-style: italic; color: #7f8c8d;">Currently drafting at this scope but flexible to pivot based on your guidance</p>
+        </div>
+        
+        <div class="scope-options">
+            <h3>Option C: System Investigation (2500+ words/series)</h3>
+            <p>Everything in B plus historical context, board dynamics, neighborhood impact</p>
+            <div class="scope-details">
+                <div><strong>Timeline:</strong> 6-8 weeks</div>
+                <div><strong>Advantage:</strong> Comprehensive deep dive</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="agenda-section">
+        <div class="section-header">
+            <h2>4. Evidence Review</h2>
+            <span class="time">5 minutes</span>
+        </div>
+        <ul class="talking-points">
+            <li>Spreadsheet showing all 2024 amendments by vendor and amount</li>
+            <li>Highland Pump Station timeline: Initial contract → amendments → final cost</li>
+            <li>Board voting records: 100% unanimous approval rate</li>
+            <li>Federal funding pressure quotes directly from meeting minutes</li>
+            <li>Comparison data: Philadelphia (25% cap), Boston (20% cap), SF (10% cap)</li>
+        </ul>
+    </div>
+
+    <div class="agenda-section">
+        <div class="section-header">
+            <h2>5. Why This Story Now</h2>
+            <span class="time">2 minutes</span>
+        </div>
+        <ul class="talking-points">
+            <li>PWSA racing to spend $354 million in federal loans before deadlines</li>
+            <li>Water rates just increased, more hikes planned</li>
+            <li>Pattern is accelerating as federal deadlines approach</li>
+            <li>Other cities prove simple policy fixes work</li>
+            <li>PublicSource has covered PWSA extensively, but I haven't seen reporting on the amendment process specifically</li>
+        </ul>
+    </div>
+
+    <div class="agenda-section">
+        <div class="section-header">
+            <h2>6. Timeline & Next Steps</h2>
+            <span class="time">3 minutes</span>
+        </div>
+        <ul class="talking-points">
+            <li>First draft in 2 weeks for Option B</li>
+            <li>RTK requests already filed - responses expected September 2025</li>
+            <li>Procurement experts already identified and ready</li>
+            <li>PWSA comment opportunity built into timeline</li>
+            <li>Graphics/data viz can be ready with draft</li>
+        </ul>
+    </div>
+
+    <div class="questions-box">
+        <h3>Questions for Discussion</h3>
+        <ol>
+            <li>Are there any concerns or gaps you're seeing with this approach?</li>
+            <li>What's your ideal word count for this piece?</li>
+            <li>Would you prefer one comprehensive story or a two-part series?</li>
+            <li>Are there specific sources PublicSource has used for PWSA stories?</li>
+            <li>Should we coordinate with any ongoing investigations?</li>
+            <li>What's the typical turnaround for fact-checking at this scope?</li>
+        </ol>
+    </div>
+
+    <div class="materials-checklist">
+        <h3>Materials Checklist</h3>
+        <div class="checkbox-item">
+            <input type="checkbox"> One-page findings summary
+        </div>
+        <div class="checkbox-item">
+            <input type="checkbox"> Amendment data spreadsheet
+        </div>
+        <div class="checkbox-item">
+            <input type="checkbox"> Highland Pump Station timeline
+        </div>
+        <div class="checkbox-item">
+            <input type="checkbox"> Cities comparison chart
+        </div>
+        <div class="checkbox-item">
+            <input type="checkbox"> Draft lede (3 versions)
+        </div>
+    </div>
+
+    <div class="bottom-line">
+        <h3>The Bottom Line</h3>
+        <p>
+            PWSA approved $16.2 million in contract amendments in 2024 without competitive bidding. The pattern is consistent: initial contracts expand through amendments, costs increase 50-85%, and board approval is unanimous. Philadelphia and Boston cap amendments at 25% and 20% respectively. PWSA has no cap. The difference costs ratepayers approximately $313 per household annually based on current customer data.
+        </p>
+    </div>
+</body>
+</html>
